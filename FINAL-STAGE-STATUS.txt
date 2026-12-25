@@ -1,0 +1,24 @@
+FINDIT FINAL PREPARATION STATUS
+
+Included:
+- Latest Findit game HTML (home, gameplay, accessibility, and results-screen improvements)
+- Capacitor Android wrapper configuration
+- AdMob integration source kept on Google's TEST IDs
+- Build script and release documentation
+
+Checks completed in this preparation pass:
+- Inline game JavaScript syntax check
+- AdMob module JavaScript syntax check
+- Root and src game HTML copies compared
+- Invalid 91-byte package-lock.json removed; npm install will generate a fresh lockfile on the user's machine
+
+Not yet completed (must happen on the user's Windows PC / Android test device):
+- npm dependency installation and Vite production build
+- Android SDK installation/configuration and native Android project generation
+- Physical-device testing
+- Confirm permanent unique application ID
+- Complete privacy policy and Play Console declarations
+- Signed release AAB generation and Play Console testing/review
+
+This ZIP is a source project, NOT a signed AAB and is not yet ready for Play Store upload.
+Keep AdMob test IDs until release checks and real-device testing are complete.

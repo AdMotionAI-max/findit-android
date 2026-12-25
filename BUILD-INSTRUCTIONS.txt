@@ -1,0 +1,26 @@
+FINDIT — BUILD THE ANDROID APP BUNDLE (.AAB)
+
+This archive contains the Findit HTML game and its Capacitor Android wrapper source.
+It does NOT contain a compiled or signed .aab yet.
+
+WINDOWS STEPS
+1. Install Node.js LTS: https://nodejs.org/
+2. Install Android Studio: https://developer.android.com/studio
+3. Open this extracted folder in File Explorer.
+4. Double-click BUILD-FINDIT.bat and let it finish. Internet is required for the first dependency install.
+5. In Android Studio, open the generated android folder (not the outer project folder).
+6. Wait for Gradle sync. Install the Android SDK/platform/build tools Android Studio requests.
+7. Check android/app/src/main/AndroidManifest.xml and ensure the application element contains the Google test AdMob app ID metadata. See docs/ANDROID_ADMOB_SETUP.md. Keep test IDs while testing.
+8. Run the app on a real Android phone and test the full game before release.
+9. In Android Studio select Build > Generate Signed Bundle / APK > Android App Bundle.
+10. Create/select an upload keystore. Back up the keystore and passwords securely; never send them to anyone.
+11. Choose release, finish the wizard, and locate the generated .aab at the path Android Studio reports (usually android/app/release/).
+12. Upload the signed .aab to the Play Console internal testing track first.
+
+IMPORTANT
+- Application ID: com.findit.wordgame. Confirm this ID is unique and keep it unchanged after publishing.
+- AdMob is configured with Google's TEST IDs. Do not switch to live ads until your own AdMob app and ad unit are configured and the app has been tested.
+- Complete and host the privacy policy, configure consent messages, and complete Play Console Data safety and ads declarations before production release.
+- A signed release bundle requires an upload key. Do not share your keystore or passwords in chat.
+
+If the batch file fails, copy the full error text and share it (remove any private paths or secrets).
